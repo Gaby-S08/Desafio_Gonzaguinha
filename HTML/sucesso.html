@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição Confirmada! - Gonzaguinha</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Montserrat:wght@300;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    
+    <style>
+        body {
+            background: linear-gradient(-45deg, #ff6f00, #ffb347, #ffd600);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite;
+            font-family: 'Montserrat', sans-serif;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .success-card {
+            background: white;
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 500px;
+            border-bottom: 10px solid #ff6f00;
+        }
+
+        .check-icon {
+            font-size: 80px;
+            color: #28a745;
+            margin-bottom: 20px;
+            display: block;
+            animation: bounceIn 1s;
+        }
+
+        h1 {
+            font-family: 'Fredoka', sans-serif;
+            color: #ff6f00;
+            font-weight: 600;
+        }
+
+        .btn-voltar {
+            background-color: #ff6f00;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        .btn-voltar:hover {
+            background-color: #d84315;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .musical-note {
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="success-card animate__animated animate__zoomIn">
+        <span class="check-icon">✅</span>
+        <h1>Tudo pronto!</h1>
+        <p class="lead">Sua inscrição foi confirmada com sucesso.</p>
+        <p>Agora você receberá as melhores poesias e músicas diretamente no seu e-mail. <span class="musical-note">♫</span></p>
+        
+        <hr>
+        
+        <p class="small text-muted italic">"A beleza de ser um eterno aprendiz"</p>
+        
+        <a href="index.html" class="btn-voltar">Voltar para a Letra</a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

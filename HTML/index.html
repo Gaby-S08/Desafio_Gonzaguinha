@@ -1,0 +1,206 @@
+<!DOCTYPE html> <html lang="pt-br"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Gonzaguinha | O Que É, O Que É?</title> <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <style> /* Início dos estilos CSS personalizados */
+        :root { /* Define variáveis de cores para facilitar o uso no código */
+            --primary-color: #ff6f00; /* Laranja principal */
+            --secondary-color: #ffd600; /* Amarelo secundário */
+            --accent-color: #d84315; /* Laranja escuro para destaque */
+        }
+
+        html { /* Estilo aplicado à página toda */
+            scroll-behavior: smooth; /* Faz o rolamento da página ser suave ao clicar em links */
+        }
+
+        body { /* Estilo do corpo da página */
+            font-family: 'Montserrat', sans-serif; /* Define a fonte principal */
+            background-color: #f8f9fa; /* Cor de fundo cinza bem claro */
+            color: #333; /* Cor do texto cinza escuro */
+        }
+
+        .navbar { /* Estiliza a barra de navegação */
+            background-color: var(--primary-color) !important; /* Usa a cor laranja definida no :root */
+            border-bottom: 4px solid var(--secondary-color); /* Adiciona uma borda amarela na parte de baixo */
+        }
+
+        .lyrics-container { /* Estiliza o container onde fica a letra da música */
+            background: white; /* Fundo branco */
+            border-radius: 15px; /* Bordas arredondadas */
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05); /* Sombra suave ao redor */
+            padding: 40px; /* Espaçamento interno */
+            margin-bottom: 40px; /* Espaço abaixo do container */
+        }
+
+        .lyrics-content { /* Estiliza o texto da letra */
+            font-size: 1.2rem; /* Aumenta um pouco o tamanho da fonte */
+            line-height: 2; /* Aumenta o espaçamento entre as linhas da música */
+            text-align: center; /* Centraliza a letra */
+        }
+
+        @keyframes floatGlowProfile { /* Cria a animação de flutuar e brilhar para a foto */
+            0% { transform: translateY(0px) scale(1); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+            50% { transform: translateY(-10px) scale(1.05); box-shadow: 0 10px 20px rgba(255, 111, 0, 0.3); }
+            100% { transform: translateY(0px) scale(1); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        }
+
+        .profile-img-sidebar { /* Estiliza a imagem do artista na lateral */
+            width: 150px; /* Largura da imagem */
+            height: 150px; /* Altura da imagem */
+            border-radius: 50%; /* Deixa a imagem redonda */
+            border: 5px solid var(--secondary-color); /* Borda amarela */
+            object-fit: cover; /* Faz a imagem preencher o círculo sem esticar */
+            display: block; /* Garante que a imagem se comporte como bloco */
+            margin: 0 auto 20px; /* Centraliza horizontalmente e dá espaço abaixo */
+            animation: floatGlowProfile 4s infinite ease-in-out; /* Aplica a animação criada acima */
+        }
+
+        .chorus { /* Estiliza o refrão da música */
+            background-color: #fff9c4; /* Fundo amarelado claro */
+            color: var(--accent-color); /* Cor do texto em destaque */
+            font-weight: 700; /* Deixa o texto em negrito */
+            padding: 25px; /* Espaçamento interno */
+            border-radius: 20px; /* Bordas bem arredondadas */
+            margin: 30px 0; /* Espaço acima e abaixo */
+            border-left: 8px solid var(--primary-color); /* Barra laranja grossa à esquerda */
+            display: block; /* Ocupa a largura total disponível */
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05); /* Pequena sombra */
+        }
+
+        .sticky-sidebar { /* Faz a lateral acompanhar o movimento do scroll */
+            position: -webkit-sticky; /* Suporte para Safari */
+            position: sticky; /* Fixa o elemento ao rolar */
+            top: 90px; /* Distância do topo para parar de rolar */
+            z-index: 10; /* Garante que fique acima de outros elementos se necessário */
+            max-height: calc(100vh - 110px); /* Limita a altura para caber na tela */
+            overflow-y: auto; /* Permite scroll dentro da lateral se o conteúdo for grande */
+        }
+
+        .sticky-sidebar::-webkit-scrollbar { /* Remove a barra de rolagem visual da lateral */
+            width: 0px;
+        }
+
+        .interjection { /* Estiliza o "No gogó!" */
+            color: var(--primary-color); /* Cor laranja */
+            font-weight: bold; /* Negrito */
+            font-style: italic; /* Itálico */
+            display: inline-block; /* Necessário para a animação funcionar */
+            animation: bounce 2s infinite; /* Animação de pulo (do Animate.css) */
+        }
+
+        .viver-text { /* Estiliza a palavra VIVER no final */
+            font-size: 2.5rem; /* Fonte grande */
+            font-weight: 900; /* Extra negrito */
+            color: var(--accent-color); /* Cor de destaque */
+            animation: heartBeat 1.5s infinite; /* Animação de batimento cardíaco */
+            margin-top: 20px; /* Espaço acima */
+        }
+    </style> </head>
+<body> <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow">
+        <div class="container"> <a class="navbar-brand fw-bold" href="#">GONZAGUINHA ONLINE</a> <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span> </button>
+            <div class="collapse navbar-collapse" id="navbarNav"> <ul class="navbar-nav ms-auto"> <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Discografia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#newsletter-section">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5"> <div class="row"> <div class="col-lg-8"> <div class="lyrics-container animate__animated animate__fadeIn"> <h1 class="text-center fw-bold mb-2">O Que É, O Que É?</h1> <p class="text-center text-muted mb-5">Composição: Gonzaguinha</p> <div class="lyrics-content"> <p>Eu fico com a pureza<br> Da resposta das crianças<br>
+                        É a vida, é bonita<br>
+                        E é bonita<br>
+                        <span class="interjection">No gogó!</span></p> <div class="chorus animate__animated animate__pulse animate__infinite"> Viver! E não ter a vergonha de ser feliz<br>
+                            Cantar e cantar e cantar<br>
+                            A beleza de ser um eterno aprendiz
+                        </div>
+
+                        <p>Ah meu Deus! Eu sei, eu sei<br>
+                        Que a vida devia ser bem melhor e será<br>
+                        Mas isso não impede que eu repita<br>
+                        É bonita, é bonita e é bonita</p>
+
+                        <p>E a vida? E a vida o que é?<br>
+                        Diga lá, meu irmão<br>
+                        Ela é a batida de um coração?<br>
+                        Ela é uma doce ilusão? Ê-ô!</p>
+
+                        <p>Eu só sei que confio na moça<br>
+                        E na moça eu ponho a força da fé<br>
+                        Somos nós que fazemos a vida<br>
+                        Como der, ou puder, ou quiser!</p>
+
+                        <div class="chorus animate__animated animate__pulse animate__infinite"> Viver! E não ter a vergonha de ser feliz<br>
+                            Cantar e cantar e cantar<br>
+                            A beleza de ser um eterno aprendiz
+                        </div>
+
+                        <p>Fico com a pureza<br>
+                        Da resposta das crianças<br>
+                        É a vida, é bonita e é bonita!</p>
+
+                        <div class="viver-text">VIVER!</div> </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4"> <div class="sticky-sidebar"> <div class="card border-0 shadow-sm mb-4 text-center p-4"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXqOO7HTyujadolO4G2BEzuX2HZ0H3eS2mQ&s" 
+                             alt="Gonzaguinha" class="profile-img-sidebar mb-3"> <h4 class="fw-bold">Sobre o Artista</h4>
+                        <p class="small text-muted text-start">
+                            Luiz Gonzaga do Nascimento Júnior, o Gonzaguinha (1945-1991), foi um dos maiores compositores e cantores da MPB...
+                        </p>
+                        <hr> </div>
+
+                    <div class="card border-0 shadow-sm mb-4 text-center p-4"> <h4 class="fw-bold">Contexto e inspiração</h4>
+                        <p class="small text-muted text-start">
+                            <strong>Celebração e otimismo:</strong> A obra reflete a beleza de viver e a necessidade de coragem para ser feliz...
+                        </p>
+                        <p class="small text-muted text-start">
+                            <strong>Resistência e fé:</strong> Mesmo reconhecendo as dificuldades, a letra mantém um tom esperançoso...
+                        </p>
+                        <p class="small text-muted text-start">
+                            <strong>Frases marcantes:</strong> Destacam-se "é a vida, é bonita e é bonita"...
+                        </p>
+                        <hr>
+                        <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#contatoModal">Enviar Sugestão</button>
+                    </div>
+
+                    <div id="newsletter-section" class="card border-0 shadow-sm mb-4 p-4 bg-white"> <h5 class="fw-bold text-dark">Newsletter</h5>
+                        <p class="small">Receba clássicos da MPB no seu e-mail.</p>
+                        <form action="sucesso.html" method="GET"> <div class="mb-3">
+                                <input type="email" class="form-control mb-2" placeholder="Seu e-mail" required> </div>
+                            <button type="submit" class="btn btn-dark w-100">Assinar</button> </form>
+                    </div>
+                </div>
+            </div> 
+        </div> 
+    </div> 
+
+    <div class="modal fade" id="contatoModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-warning"> <h5 class="modal-title fw-bold">Entre em Contato</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button> </div>
+                <div class="modal-body"> <form>
+                        <div class="mb-3">
+                            <label class="form-label">Nome</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Mensagem</label>
+                            <textarea class="form-control" rows="3"></textarea> </div>
+                        <button type="submit" class="btn btn-warning w-100 fw-bold">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">© 2026 Portal da Música Brasileira | "É a vida, é bonita!"</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
